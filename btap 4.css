@@ -1,0 +1,18 @@
+h3{
+    color:rgb(116, 206, 209);
+}
+.phongkham{
+    background-color: #dbdbdb;
+    margin: 10px;
+    padding: 15px;
+    text-align: center;
+}
+.rang{
+    background-color: white;
+    display: inline-block;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    border:1px solid #ccc;
+    border-radius: 10px;
+}
